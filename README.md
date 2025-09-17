@@ -8,7 +8,7 @@ In the fast-evolving world of IoT and embedded systems, tools that simplify test
 
 That’s where Appron Commander comes in — a powerful IoT command tool for Android that allows you to send and receive TCP, UDP, and MQTT messages from your smartphone. No laptop. No coding. Just plug, play, and debug — anytime, anywhere.
 
-🔗 Download Link
+🔗 Download Link  https://play.google.com/store/apps/details?id=com.appron.commander&pcampaignid=web_share
 
 👉 Appron Commander on Google Play
 
